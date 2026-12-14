@@ -1,0 +1,18 @@
+{
+  "id": "/kepa/",
+  "name": "Αναζήτηση ΚΕ.Π.Α. Ελλάδας",
+  "short_name": "ΚΕΠΑ ΤΚ",
+  "start_url": "/kepa/index.html",
+  "scope": "/kepa/",
+  "display": "standalone",
+  "background_color": "#f0f4f8",
+  "theme_color": "#004a87",
+  "icons": [
+    {
+      "src": "/kepa/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
